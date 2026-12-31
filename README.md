@@ -5,7 +5,7 @@
 I'm a software developer interested in building scalable, reliable, and practical software solutions. I enjoy working on backend systems, designing application architectures, solving engineering problems, and learning new technologies.
 
 - Interested in Software Development and Backend Engineering.
--  Working with Java, Spring Boot, JavaScript, and Node.js.
+-  Working with Java, JavaScript, and Node.js.
 -  Experienced in developing REST APIs, database integration, and multi-service applications.
 -  Interested in Data Structures, Algorithms, OOP, and System Design.
 -  Building projects that solve real-world problems.
@@ -17,17 +17,13 @@ I'm a software developer interested in building scalable, reliable, and practica
 **Languages**
 - Java
 - JavaScript
-- Python
 
 **Backend Development**
-- Spring Boot
 - Node.js
 - Express.js
-- FastAPI
 - REST APIs
 
 **Databases**
-- PostgreSQL
 - SQL
 
 **Tools & Technologies**
@@ -52,14 +48,7 @@ A collaborative project focused on evaluating the authenticity, provenance, and 
 
 **Technologies:** Node.js, Express.js, PostgreSQL, Python, FastAPI.
 
-### 2. [DevTrack](https://github.com/sunandaSahoo30/DevTrack)
-**Developer Career Management Platform**
-
-A platform designed to help developers organize and manage their career development journey.
-
-**Technologies:** Java, Spring Boot.
-
-### 3. [SmartFileOrganizer](https://github.com/sunandaSahoo30/SmartFileOrganizer)
+### 2. [SmartFileOrganizer](https://github.com/sunandaSahoo30/SmartFileOrganizer)
 **Java-Based File Organization Tool**
 
 A Java application that scans directories, identifies duplicate files using SHA-256 hashing, and helps organize files efficiently.
