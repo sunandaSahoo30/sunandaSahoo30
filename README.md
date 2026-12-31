@@ -1,4 +1,4 @@
-# Hi, I'm Sunanda Sahoo 👋
+# Hi, I'm Sunanda Sahoo 
 
 ## Aspiring Software Development Engineer | Java | Backend Development | Problem Solving
 
